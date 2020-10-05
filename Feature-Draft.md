@@ -21,3 +21,24 @@ As a user, I would like to comment on other people's projects
 As a user, I would like to be able to like other people's projects
 
 As a user, I would like to be able to like other people's comments
+
+
+***
+
+
+## Stretch Features
+
+as one user, I'd like to be able to connect to another user
+
+when I'm connected to a user I would like to be able to 
+* See them in my connections list
+
+As a user I'd like to be able to post projects that I would like help with
+
+As a user I'd like projects that fit my skill set to be suggested to me
+
+As a user I'd like the list of technologies used in my projects to create a list of skills that I have.
+
+As a user I'd like to be able to search for users and projects based on skill, technology, or any other field of a user or project.
+|
+
