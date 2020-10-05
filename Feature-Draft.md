@@ -15,7 +15,9 @@ As a user, I would like my projects to list the following:
 * A link to the project's website (if available)
 
 As a user, I would like to comment on other people's projects
+
 As a user, I would like to be able to like other people's projects
+
 As a user, I would like to be able to like other people's comments
 
 
