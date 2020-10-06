@@ -13,7 +13,21 @@ git clone https://github.com/SEI-39/final-project.git
 ```
 
 ## Front-end
-To install dependencies of the front end, navigate to the front-end directory from the command line
+Install Node dependencies from the front-end directory with the following command:
 ```bash
-cd front-end
+npm install
 ```
+Then run `npm start` to start the development server
+
+## Back-end
+Install Python dependencies in a virtual environment from the back-end directory:
+```bash
+pipenv install
+```
+Then run `pipenv shell` to enter the virtual environment
+
+From there, you can run the following command:
+```bash
+python3 manage.py runserver
+```
+to start the development server.
