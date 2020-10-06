@@ -7,9 +7,9 @@ This project is created using Python, Django and PostgreSQL on the back-end, and
 2. [NodeJS](https://nodejs.org/en/)
 3. [PostgreSQL](https://www.postgresql.org/)
 
-The repository can then be cloned down with this link: *https://github.com/SEI-39/final-project.git*
+The repository can then be cloned down with this link: *https://github.com/SEI-39/developerverse.git*
 ```bash
-git clone https://github.com/SEI-39/final-project.git
+git clone https://github.com/SEI-39/developerverse.git
 ```
 
 ## Front-end
