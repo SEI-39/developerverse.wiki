@@ -24,6 +24,21 @@ Install Python dependencies in a virtual environment from the back-end directory
 ```bash
 pipenv install
 ```
+
+### Environment Variables
+Certain environment variables are needed for connecting to the database
+Write these in a `.env` file:
+```
+DB_NAME=database-name
+DB_USER=database-user
+DB_PWD=database-password
+DB_HOST=(On a development environment, this should be localhost)
+DB_PORT=(On the default settings, this will be 5432)
+SECRET_KEY=(This can be generated with a terminal command)
+```
+
+### Database Setup
+
 Then run `pipenv shell` to enter the virtual environment
 
 From there, you can run the following command:
