@@ -39,7 +39,7 @@ Now we will create a `Procfile` so that Heroku knows what commands it needs to r
 web: gunicorn developerverse_project.wsgi --log-file -
 ```
 
-We will also need a file that tells Heroku our preferred runtime version of Python. Heroku has up to 5 (supported Python runtimes)[https://devcenter.heroku.com/articles/python-support#supported-runtimes] depending on the version of Heroku you intend on using for your project. For this particular project, we are using Python 3.8.6. We created the `runtime.txt` file with _**nothing but the following text**_:
+We will also need a file that tells Heroku our preferred runtime version of Python. Heroku has up to 5 [supported Python runtimes](https://devcenter.heroku.com/articles/python-support#supported-runtimes) depending on the version of Heroku you intend on using for your project. For this particular project, we are using Python 3.8.6. We created the `runtime.txt` file with _**nothing but the following text**_:
 
 ```txt
 python-3.8.6
