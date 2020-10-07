@@ -78,7 +78,7 @@ We need to add the following environmental variables:
 
 The password to connect to the PostgreSQL should have been automatically generated when Heroku created the PostgreSQL database.
 
-### Deploying to Heroku
+## Deploying to Heroku
 
 Once you have added the necessary environmental variables, run the following command to deploy the `back-end` subdirectory **only**:
 
