@@ -38,6 +38,10 @@ SECRET_KEY=(This can be generated with a terminal command)
 ```
 
 ### Database Setup
+First, open the `settings.sql` file in a text editor and replace the values with those in you `.env`
+To create your database, run `psql -f settings.sql` in the back-end directory
+
+### Development Server
 
 Then run `pipenv shell` to enter the virtual environment
 
