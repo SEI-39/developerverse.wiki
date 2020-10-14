@@ -45,7 +45,11 @@ To create your database, run `psql -f settings.sql` in the back-end directory
 
 Then run `pipenv shell` to enter the virtual environment
 
-From there, you can run the following command:
+From there, you can run the following commands:
+```bash
+python3 manage.py migrate
+```
+to run the initial database migrations, and
 ```bash
 python3 manage.py runserver
 ```
