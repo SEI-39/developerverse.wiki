@@ -35,6 +35,7 @@ DB_PWD=database-password
 DB_HOST=(On a development environment, this should be localhost)
 DB_PORT=(On the default settings, this will be 5432)
 SECRET_KEY=(This can be generated with a terminal command)
+CURRENT_ENV = 'test'
 ```
 
 ### Database Setup
