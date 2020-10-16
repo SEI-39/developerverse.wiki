@@ -51,7 +51,7 @@ Change the following lines of code to prepare for deployment to Heroku:
 
 ```Python
 
-ALLOWED_HOSTS = ['127.0.0.1', '.herokuapp.com']
+ALLOWED_HOSTS = ['.herokuapp.com']
 
 # Add this line of code after your DATABASES variable is declared
 
@@ -67,16 +67,15 @@ Now that our code files have been successfully changed, we need to initialize an
 heroku create developer-verse
 ```
 
-Once the Heroku app has been created, we need to add in the environmental variables. You can accomplish this via the command line (with `heroku config:set [var_name]`), or directly on Heroku's website.
+This command creates our Heroku app and adds the `Heroku` remote path to our .git file. We will now need to add environmental variables (or config variables in Heroku). You can accomplish this via the command line with `heroku config:set [var_name]`, or directly on Heroku's website under the settings page on your application.
 
-We need to add the following environmental variables:
+We need to add the following environmental variables for this project to be deployed correctly:
 
-1. SECRET_KEY
-2. DB_PWD
-3. DB_HOST
-4. DB_PORT
+1. SECRET_KEY, so our authentication and encryption perform as expected. _Without this the app will not deploy at all_
+2. CURRENT_ENV = 'development', so our settings.py file sets the correct CORS policy and turns off debugging
+3. DISABLE_COLLECTSTATIC = 1, so Django does not generate any static files (HTML, CSS, etc.). We want our server to function purely as a back-end with no front-facing UI. _NOTE: this will cause the admin panel to function poorly_
 
-The password to connect to the PostgreSQL should have been automatically generated when Heroku created the PostgreSQL database.
+The information to connect to the remote PostgreSQL server should have been automatically generated when Heroku created the PostgreSQL database and is being fed to Heroku using the DATABASE_URL config variable.
 
 ## Deploying to Heroku
 
