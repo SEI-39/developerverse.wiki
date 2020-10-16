@@ -1,5 +1,5 @@
 # <Developer-Verse/>
-
+![image](https://i.imgur.com/6FctXgY.png)
 ![image](https://raw.githubusercontent.com/SEI-39/developerverse/main/front-end/assets/DeveloperVerse_Mock_A1.jpg)
 
 To begin: DeveloperVerse draws inspiration from 80's futurism, and uses a dark color theme. Its style elements evoke the terminal interface of classic computers, while using modern spacing and layout conventions to maximize readability. A palette of colors, along with wireframing and visual examples of page layout, are all available to view in the "DeveloperVerse_Mock_A1.jpg" file.
