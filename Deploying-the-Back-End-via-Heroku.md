@@ -1,3 +1,5 @@
+You can find the deployed version of the Developer-verse application [here](https://developer-verse.herokuapp.com/). Please keep in mind that since there is not route to the database on the root directory, a 404 error will be returned.
+
 ## Getting Started
 
 ### Setting Up the Code
