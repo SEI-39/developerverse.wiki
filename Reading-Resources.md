@@ -1,3 +1,7 @@
 * [Handling migration conflicts in Django](https://www.algotech.solutions/blog/python/django-migrations-and-how-to-manage-conflicts/)
 * [Documenting React components with Storybook](https://dev.to/emmabostian/documenting-react-components-with-storybook-4h3b)
 * [What is Continuous Integration?](https://code-maze.com/what-is-continuous-integration/)
+* [Setting up Object Level Permissions in Django REST Framework](https://www.django-rest-framework.org/tutorial/4-authentication-and-permissions/)
+* [Django Guardian documentation](https://github.com/rpkilby/django-rest-framework-guardian)
+* [How to only display JSON in Django REST Framework](https://stackoverflow.com/questions/45498989/django-rest-framework-output-in-json-to-the-browser-by-default)
+* [Referencing the User model in Django](https://docs.djangoproject.com/en/3.1/topics/auth/customizing/#referencing-the-user-model)
