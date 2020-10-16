@@ -11,22 +11,22 @@ A Universal.css stylesheet will be implemented. This can be imported into every 
 ## Colors
 
 #### Site Background - #0D0D0D "Black"
-![image](https://i.imgur.com/v8ts5ER.png)
+![image](https://i.imgur.com/v8ts5ER.png =290x155)
 
 #### Header Background - #201A26 "Purple"
-![image](https://i.imgur.com/pR5YskT.png)
+![image](https://i.imgur.com/pR5YskT.png =290x155)
 
 #### Element Background - #323033 "Medium Gray"
-![image](https://i.imgur.com/oIB6Hn0.png)
+![image](https://i.imgur.com/oIB6Hn0.png =290x155)
 
 #### Headings - #B0B0B0 "Light Gray"
-![image](https://i.imgur.com/p0Cn55Y.png)
+![image](https://i.imgur.com/p0Cn55Y.png =290x155)
 
 #### Paragraph - #D9D9D9 "White"
-![image](https://i.imgur.com/ll9oGAO.png)
+![image](https://i.imgur.com/ll9oGAO.png =290x155)
 
 #### Title, Accents - #F2CE18 "Yellow"
-![image](https://i.imgur.com/cnY5oNB.png)
+![image](https://i.imgur.com/cnY5oNB.png =290x155)
 
 ## Elements
 
